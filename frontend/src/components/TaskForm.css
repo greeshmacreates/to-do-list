@@ -1,0 +1,84 @@
+.task-form {
+  background: linear-gradient(135deg, #fff9f0 0%, #ffe8d6 100%);
+  padding: 25px;
+  border-radius: 25px;
+  border: 3px solid #d4a5a5;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+  border-left: 6px solid #d4696d;
+}
+
+.task-form h2 {
+  margin-top: 0;
+  color: #5a4a6b;
+  font-size: 1.8em;
+  font-family: 'Caveat', cursive;
+  font-weight: 700;
+}
+
+.form-group {
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  font-weight: 600;
+  color: #5a4a6b;
+  margin-bottom: 8px;
+  font-size: 0.95em;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+  padding: 12px 15px;
+  border: 2px solid #d4a5a5;
+  border-radius: 15px;
+  font-size: 1em;
+  font-family: 'Caveat', cursive;
+  transition: all 0.3s ease;
+  background: white;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+  outline: none;
+  border-color: #d4696d;
+  box-shadow: 0 0 0 4px rgba(212, 105, 109, 0.1);
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+@media (max-width: 600px) {
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+.submit-btn {
+  background: linear-gradient(135deg, #d4696d 0%, #ddb6c6 100%);
+  color: white;
+  padding: 14px 28px;
+  border: none;
+  border-radius: 20px;
+  font-size: 1.2em;
+  font-weight: 600;
+  font-family: 'Caveat', cursive;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 15px rgba(212, 105, 109, 0.3);
+}
+
+.submit-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(212, 105, 109, 0.4);
+}
+
+.submit-btn:active {
+  transform: translateY(-1px);
+}

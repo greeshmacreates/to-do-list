@@ -1,0 +1,120 @@
+body {
+  margin: 0;
+  font-family: 'Caveat', cursive;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: #f5e6d3;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.app {
+  max-width: 900px;
+  margin: 0 auto;
+  background: #faf8f3;
+  border-radius: 30px;
+  border: 3px solid #d4a5a5;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+.app-header {
+  background: linear-gradient(135deg, #ddb6c6 0%, #c9b8d9 100%);
+  color: #5a4a6b;
+  padding: 40px 30px;
+  text-align: center;
+  border-bottom: 3px solid #d4a5a5;
+  position: relative;
+}
+
+.app-header::before {
+  content: '🌸';
+  position: absolute;
+  top: 10px;
+  left: 20px;
+  font-size: 2em;
+}
+
+.app-header::after {
+  content: '🌼';
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-size: 1.8em;
+}
+
+.app-header h1 {
+  margin: 0 0 20px 0;
+  font-size: 4em;
+  font-family: 'Caveat', cursive;
+  font-weight: 700;
+  letter-spacing: 3px;
+  color: #5a4a6b;
+}
+
+.nav {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.nav button {
+  padding: 12px 24px;
+  background: rgba(255, 255, 255, 0.3);
+  color: #5a4a6b;
+  border: 2px solid #d4a5a5;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 1em;
+  font-weight: 600;
+  font-family: 'Comfortaa', cursive;
+  transition: all 0.3s ease;
+}
+
+.nav button:hover {
+  background: rgba(255, 255, 255, 0.5);
+  transform: scale(1.05);
+}
+
+.nav button.active {
+  background: #fff9f0;
+  color: #d4696d;
+  border-color: #d4696d;
+  box-shadow: 0 4px 12px rgba(212, 105, 109, 0.2);
+}
+
+.app-main {
+  padding: 30px;
+  background: #faf8f3;
+}
+
+.today-view, .all-tasks-view {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.app-footer {
+  background: linear-gradient(135deg, #ddb6c6 0%, #c9b8d9 100%);
+  border-top: 3px solid #d4a5a5;
+  padding: 25px;
+  text-align: center;
+  color: #5a4a6b;
+}
+
+.app-footer p {
+  margin: 8px 0;
+  font-size: 1.15em;
+  font-family: 'Caveat', cursive;
+  font-weight: 600;
+}
+
+.footer-text {
+  font-size: 1em;
+  opacity: 0.85;
+}today-view, .all-tasks-view {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
